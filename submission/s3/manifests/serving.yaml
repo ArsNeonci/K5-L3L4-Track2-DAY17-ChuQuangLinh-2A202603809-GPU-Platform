@@ -1,0 +1,70 @@
+# AI-assisted example for the selected parcel classifier; not deployed.
+# Build/publish this image and implement the serving contract before deployment.
+# /ready must return 503 until weights are loaded and a CUDA warmup succeeds.
+# /live reports process health; it must not fail merely because the queue is busy.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: parcel-classifier
+spec:
+  replicas: 1 # User-selected single-GPU budget; peak sizing also gives one replica.
+  selector:
+    matchLabels:
+      app: parcel-classifier
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1 # User accepts downtime; queued images survive model rollouts.
+      maxSurge: 0 # No spare GPU assumed in the daily cost estimate.
+  template:
+    metadata:
+      labels:
+        app: parcel-classifier
+    spec:
+      terminationGracePeriodSeconds: 60
+      containers:
+        - name: inference
+          image: parcel-classifier:day17 # Local build placeholder, not a published image.
+          ports:
+            - name: http
+              containerPort: 8000
+          env:
+            - name: MODEL_PATH
+              value: /models/model.pt
+          resources:
+            requests:
+              cpu: "1"
+              memory: 1Gi
+              nvidia.com/gpu: 1
+            limits:
+              cpu: "2"
+              memory: 3Gi
+              nvidia.com/gpu: 1
+          startupProbe:
+            httpGet:
+              path: /ready
+              port: http
+            periodSeconds: 5
+            failureThreshold: 120
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            periodSeconds: 2
+            failureThreshold: 2
+          livenessProbe:
+            httpGet:
+              path: /live
+              port: http
+            periodSeconds: 10
+            failureThreshold: 3
+          volumeMounts:
+            - name: weights
+              mountPath: /models
+              readOnly: true
+      volumes:
+        - name: weights
+          persistentVolumeClaim:
+            # Must contain model.pt and support concurrent mounts across GPU nodes
+            # (ReadOnlyMany/ReadWriteMany, or distribute weights through an init container).
+            claimName: parcel-model-weights

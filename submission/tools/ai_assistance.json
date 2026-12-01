@@ -1,0 +1,41 @@
+{
+  "tool": "Codex with spawned agents",
+  "student_id": "2A202603809",
+  "scope": [
+    "Read repository instructions and plan the lab workflow",
+    "Install isolated CUDA PyTorch environment and verify the existing GPU",
+    "Generate and debug code within the allowed lab exercise files",
+    "Run the unchanged benchmark/checker commands on the student's computer",
+    "Generate AI-assisted S2 predictions at the student's explicit request, commit them before matrix, and preserve them unchanged",
+    "Offer S3 assumption options and transcribe the student's selected values into numeric YAML with calculated sizing",
+    "Prepare draft Kubernetes manifests, reproducibility utilities and bonus experiments",
+    "Run independent correctness and source-integrity checks"
+  ],
+  "measurement_policy": "Timing and result JSON files are produced by executed scripts on this computer; values are not manually fabricated or altered.",
+  "student_selected_s3": {
+    "application": "Parcel image classification",
+    "peak_images_per_second": 1000,
+    "average_images_per_second": 250,
+    "reason": "Hypothetical 20 lanes x 50 images/s; 100x increase from 10 images/s",
+    "slo_p95_ms": 500,
+    "gpu_hour_usd_assumption": 0.5,
+    "availability": "One active GPU; accept interruptions; durable queue and manual fallback",
+    "failure_modes": ["Damaged or blurred camera image", "Wrong model version", "GPU OOM and growing queue"]
+  },
+  "student_authored_work_still_required": [
+    "submission/s1/OPTIMISE.md",
+    "submission/s2/FINDINGS.md",
+    "submission/s3/DESIGN.* answering all eight questions",
+    "report/individual/2A202603809_ChuQuangLinh.md"
+  ],
+  "limitations_to_disclose": [
+    "Public GPU thresholds are provisional and not calibrated for official grading",
+    "Windows case-insensitive glob can treat design.yaml as a DESIGN artifact; check portable filenames separately",
+    "Serving manifests are design drafts, not a deployed application; image, weights storage and external metrics are required",
+    "S3 throughput comes from component benchmarks, not an end-to-end production SLO test",
+    "S1 cold start excludes image pulls, GPU node provisioning and cluster scheduling",
+    "policy_queue was verified with the simulator; live running has different semantics and the live path is not verified",
+    "Existing NVIDIA driver was not installed by this automation; do not claim the full local-driver-install bonus",
+    "Bonus points and judged points require student explanation and TA evaluation"
+  ]
+}

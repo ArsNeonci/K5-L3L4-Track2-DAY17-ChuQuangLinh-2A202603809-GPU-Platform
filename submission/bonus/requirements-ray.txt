@@ -1,0 +1,4 @@
+# Optional CPU-only bonus; install into the lab's .venv, not the global interpreter.
+ray==2.60.1
+# Satisfies Ray >=24.2 and inherited langchain-core <26.
+packaging==25.0

@@ -1,0 +1,39 @@
+# AI-assisted draft. Requires an external.metrics.k8s.io adapter exposing this metric.
+# The queue exporter must count pending images, not HTTP calls or batches.
+# One full S1 batch is the initial queue target; validate using serving load tests.
+# Maximum two replicas is an emergency ceiling, not the expected 1000-RPS peak size.
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: parcel-classifier
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: parcel-classifier
+  minReplicas: 1
+  maxReplicas: 2
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: parcel_pending_images
+          selector:
+            matchLabels:
+              queue: parcel-images
+        target:
+          type: AverageValue
+          averageValue: "128"
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0
+      policies:
+        - type: Pods
+          value: 4
+          periodSeconds: 15
+    scaleDown:
+      stabilizationWindowSeconds: 120
+      policies:
+        - type: Pods
+          value: 1
+          periodSeconds: 30

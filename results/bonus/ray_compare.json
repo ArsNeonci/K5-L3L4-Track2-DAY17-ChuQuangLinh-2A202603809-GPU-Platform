@@ -1,0 +1,104 @@
+{
+  "time": 1796156156.3675382,
+  "python": "3.12.6",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 16,
+  "n": 4,
+  "tasks": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ]
+  ],
+  "w1_steps": 800000,
+  "ai_assisted": true,
+  "script_sha256": "036a69ae73e31953cc7c911395307770277f6ecf5af5d51ca29d356a86c359aa",
+  "workload_sha256": "40ef657fe7d3d72665420e188ec72d205f9ca843404f8133bcaf74e4485f6003",
+  "limitations": "One Windows machine; startup and warm paths separated; no multi-node claim.",
+  "sequential": {
+    "first_batch_s": 2.1585006000241265,
+    "warm_seconds": [
+      2.1628750000381842,
+      2.145343200012576,
+      2.1402818000060506
+    ],
+    "warm_median_s": 2.145343200012576
+  },
+  "processes": {
+    "start_method": "spawn",
+    "cold_start_first_batch_shutdown_s": 0.9990789999719709,
+    "startup_and_50ms_probe_batch_s": 0.3222855000058189,
+    "probe_worker_count": 4,
+    "warm_seconds": [
+      0.7265457999892533,
+      0.7031649999553338,
+      0.7105232999892905
+    ],
+    "warm_median_s": 0.7105232999892905,
+    "shutdown_s": 0.023511099978350103
+  },
+  "ray_version": "2.60.1",
+  "ray": {
+    "local_mode": false,
+    "init_s": 9.781598999979906,
+    "first_batch_s": 1.179025300021749,
+    "cold_init_and_first_batch_s": 10.960624300001655,
+    "warm_seconds": [
+      0.7975992999854498,
+      0.875203599978704,
+      0.7572312999982387
+    ],
+    "warm_median_s": 0.7975992999854498,
+    "shutdown_s": 0.21166090003680438
+  },
+  "warm_speedup": {
+    "processes": 3.0193847267850495,
+    "ray": 2.6897506054126583
+  },
+  "results_correct": true,
+  "result_sha256": "6817dd51014c7aa18613c2ec66df60948882963541762632e041461d4c99983f"
+}
