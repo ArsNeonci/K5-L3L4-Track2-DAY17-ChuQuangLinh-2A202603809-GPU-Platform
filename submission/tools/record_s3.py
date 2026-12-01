@@ -53,7 +53,8 @@ def main():
                                  "Damaged/blurred image, wrong model version, GPU OOM and queue growth"],
             "calculated_by": "submission/tools/record_s3.py",
             "not_measured": ["production end-to-end SLO", "CPU process cold start (assumed 0.5s)",
-                             "cloud GPU price", "production partial-batch capacity", "node provisioning time"],
+                             "cloud GPU price", "production partial-batch capacity", "node provisioning time",
+                             "accuracy and throughput on real labeled parcel-camera data"],
         },
         "app": {"name": "Parcel image classification", "one_line": "Classify parcel images at sorting lanes."},
         "load": {"peak_rps": peak, "peak_to_avg": peak / average, "slo_p95_ms": 500,
@@ -64,6 +65,8 @@ def main():
             "from_s2": {"queue_policy_p95_wait_s": s2["autoscale_queue_sim"]["p95_wait_s"],
                         "cpu_policy_p95_wait_s": s2["autoscale_cpu_sim"]["p95_wait_s"]},
             "cpu_preprocessing": {"source": "results/s3/preprocess.json", "scope": "Decoded RGB resize and normalize only; excludes JPEG, network and serving."},
+            "gpu_capacity_scope": "S1 exported throughput includes CPU preprocessing and GPU execution; it is a conservative component-sizing proxy, not isolated GPU kernel throughput.",
+            "dataset_scope": "The lab uses CIFAR-10 as a throughput proxy. A real parcel classifier needs representative labeled data and accuracy validation before deployment.",
         },
         "latency_interpretation": {
             "latency_s_fields": "Mean active service time of the measured stage, excluding queue wait; GPU batch service time applies to each image in that batch and is NOT divided by batch size.",

@@ -1,0 +1,14 @@
+# Install into the existing CUDA .venv; do not install upstream requirements wholesale.
+# Use normal pip dependency resolution for a clean environment.
+# Choose one OpenCV distribution; do not install opencv-python-headless alongside this.
+numpy==2.3.5
+Pillow==11.0.0
+opencv-python==4.13.0.92
+tqdm==4.67.0
+loguru==0.7.3
+win32-setctime==1.2.0; sys_platform == "win32"
+tabulate==0.9.0
+thop==0.1.1.post2209072238
+pycocotools==2.0.11
+onnx==1.17.0
+onnxruntime-gpu==1.20.2

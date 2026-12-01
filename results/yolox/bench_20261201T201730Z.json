@@ -1,0 +1,1707 @@
+{
+  "time_utc": "20261201T201730Z",
+  "status": "complete",
+  "warmup": 5,
+  "repeats": 20,
+  "python": "3.12.6 (tags/v3.12.6:a4a2d2b, Sep  6 2024, 20:11:23) [MSC v.1940 64 bit (AMD64)]",
+  "torch": "2.7.1+cu126",
+  "torchvision": "0.22.1+cu126",
+  "cuda": "12.6",
+  "cudnn": 90701,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "opencv": "4.13.0",
+  "source_tag": "0.3.0",
+  "source_archive_sha256": "50b484d2fe08dd8d90fe66d41b71072eb10c7065a661086364b1482d98413bf6",
+  "weights_sha256": "9de513de589ac98bb92d3bca53b5af7b9acfa9b0bacb831f7999d0f7afaee8f0",
+  "image_sha256": "5a9522051c3cec2bbd2f6323fccba32e8fbf3ddcc2b3e2fd46b04c720bc6f866",
+  "scope": "Repeated official dog.jpg, 416x416, pretrained COCO80 weights; CPU preprocessing and CPU NMS; no accuracy claims on COCO",
+  "variants": [
+    {
+      "batch": 1,
+      "dtype": "torch.float32",
+      "channels_last": false,
+      "median_ms": {
+        "preprocess_cpu": 5.920399999013171,
+        "host_to_device": 0.6904500187374651,
+        "gpu_forward": 15.236700011882931,
+        "device_to_host": 0.3824500017799437,
+        "nms_cpu": 1.3975499605294317,
+        "total": 25.246849982067943
+      },
+      "end_to_end_images_per_second": 39.608901732702066,
+      "gpu_forward_images_per_second": 65.63100928810775,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 5.9621999971568584,
+          "host_to_device": 0.6538999732583761,
+          "gpu_forward": 18.931000027805567,
+          "device_to_host": 0.49240002408623695,
+          "nms_cpu": 3.2189999474212527,
+          "total": 29.25849996972829
+        },
+        {
+          "preprocess_cpu": 6.4070000080391765,
+          "host_to_device": 0.7406999939121306,
+          "gpu_forward": 18.611499981489033,
+          "device_to_host": 0.35820004995912313,
+          "nms_cpu": 1.2394999503158033,
+          "total": 27.356899983715266
+        },
+        {
+          "preprocess_cpu": 6.469100015237927,
+          "host_to_device": 0.7344000041484833,
+          "gpu_forward": 15.380299999378622,
+          "device_to_host": 0.37239998346194625,
+          "nms_cpu": 1.9388000364415348,
+          "total": 24.895000038668513
+        },
+        {
+          "preprocess_cpu": 5.891899985726923,
+          "host_to_device": 0.6315999780781567,
+          "gpu_forward": 14.427700021769851,
+          "device_to_host": 0.347500026691705,
+          "nms_cpu": 1.0631999466568232,
+          "total": 22.36189995892346
+        },
+        {
+          "preprocess_cpu": 5.384699965361506,
+          "host_to_device": 0.5772000295110047,
+          "gpu_forward": 13.418800022918731,
+          "device_to_host": 0.38539996603503823,
+          "nms_cpu": 1.539300021249801,
+          "total": 21.30540000507608
+        },
+        {
+          "preprocess_cpu": 5.398100009188056,
+          "host_to_device": 0.630199967417866,
+          "gpu_forward": 13.64130002912134,
+          "device_to_host": 0.5074000218883157,
+          "nms_cpu": 4.980599973350763,
+          "total": 25.15760000096634
+        },
+        {
+          "preprocess_cpu": 7.624399964697659,
+          "host_to_device": 0.7061000214889646,
+          "gpu_forward": 23.657099984120578,
+          "device_to_host": 0.39679999463260174,
+          "nms_cpu": 1.7937000375241041,
+          "total": 34.17810000246391
+        },
+        {
+          "preprocess_cpu": 7.676100009121001,
+          "host_to_device": 0.7173999911174178,
+          "gpu_forward": 23.060799983795732,
+          "device_to_host": 0.44110004091635346,
+          "nms_cpu": 1.7766999662853777,
+          "total": 33.67209999123588
+        },
+        {
+          "preprocess_cpu": 5.956800014246255,
+          "host_to_device": 0.7049000123515725,
+          "gpu_forward": 21.248699980787933,
+          "device_to_host": 0.38570002652704716,
+          "nms_cpu": 1.3844999484717846,
+          "total": 29.680599982384592
+        },
+        {
+          "preprocess_cpu": 9.287699998822063,
+          "host_to_device": 0.686699990183115,
+          "gpu_forward": 13.952500012237579,
+          "device_to_host": 0.3410999779589474,
+          "nms_cpu": 1.0680999839678407,
+          "total": 25.336099963169545
+        },
+        {
+          "preprocess_cpu": 5.00790000660345,
+          "host_to_device": 0.5981000140309334,
+          "gpu_forward": 13.552599994000047,
+          "device_to_host": 0.3480999730527401,
+          "nms_cpu": 1.042500021867454,
+          "total": 20.549200009554625
+        },
+        {
+          "preprocess_cpu": 4.906499991193414,
+          "host_to_device": 0.5926999729126692,
+          "gpu_forward": 13.316299999132752,
+          "device_to_host": 0.3795000375248492,
+          "nms_cpu": 1.297399983741343,
+          "total": 20.492399984505028
+        },
+        {
+          "preprocess_cpu": 4.722999990917742,
+          "host_to_device": 0.6942000472918153,
+          "gpu_forward": 13.403199962340295,
+          "device_to_host": 0.3457000129856169,
+          "nms_cpu": 1.0318999993614852,
+          "total": 20.198000012896955
+        },
+        {
+          "preprocess_cpu": 4.669599991757423,
+          "host_to_device": 0.6578000029549003,
+          "gpu_forward": 13.351399975363165,
+          "device_to_host": 0.34630001755431294,
+          "nms_cpu": 1.0190000175498426,
+          "total": 20.044100005179644
+        },
+        {
+          "preprocess_cpu": 4.829400044400245,
+          "host_to_device": 0.7198999519459903,
+          "gpu_forward": 13.152500032447278,
+          "device_to_host": 0.3496999852359295,
+          "nms_cpu": 1.0579000227153301,
+          "total": 20.109400036744773
+        },
+        {
+          "preprocess_cpu": 5.084100004751235,
+          "host_to_device": 0.8425000123679638,
+          "gpu_forward": 15.09310002438724,
+          "device_to_host": 0.415199960116297,
+          "nms_cpu": 1.4732000418007374,
+          "total": 22.908100043423474
+        },
+        {
+          "preprocess_cpu": 5.7700000470504165,
+          "host_to_device": 0.6622999790124595,
+          "gpu_forward": 16.78329997230321,
+          "device_to_host": 0.39250002009794116,
+          "nms_cpu": 1.7707999795675278,
+          "total": 25.378899998031557
+        },
+        {
+          "preprocess_cpu": 5.9489000122994184,
+          "host_to_device": 0.8597000269219279,
+          "gpu_forward": 16.81339996866882,
+          "device_to_host": 0.3782000276260078,
+          "nms_cpu": 1.4105999725870788,
+          "total": 25.41080000810325
+        },
+        {
+          "preprocess_cpu": 6.452700006775558,
+          "host_to_device": 0.736100017093122,
+          "gpu_forward": 18.73199996771291,
+          "device_to_host": 0.3921000170521438,
+          "nms_cpu": 1.3841000036336482,
+          "total": 27.69700001226738
+        },
+        {
+          "preprocess_cpu": 6.28939998568967,
+          "host_to_device": 0.681100005749613,
+          "gpu_forward": 18.387800024356693,
+          "device_to_host": 0.39140001172199845,
+          "nms_cpu": 1.4594999956898391,
+          "total": 27.209200023207814
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 0.0,
+        "raw_mean_absolute_difference": 0.0,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 1.0,
+            "maximum_score_difference": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "batch": 1,
+      "dtype": "torch.float32",
+      "channels_last": true,
+      "median_ms": {
+        "preprocess_cpu": 8.038549975026399,
+        "host_to_device": 0.9325499995611608,
+        "gpu_forward": 20.661049988120794,
+        "device_to_host": 0.45185000635683537,
+        "nms_cpu": 2.057650010101497,
+        "total": 33.50970000610687
+      },
+      "end_to_end_images_per_second": 29.842105414783127,
+      "gpu_forward_images_per_second": 48.40025074112673,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 8.129199966788292,
+          "host_to_device": 0.9717000066302717,
+          "gpu_forward": 18.73770001111552,
+          "device_to_host": 0.3966999938711524,
+          "nms_cpu": 2.0714999991469085,
+          "total": 30.306799977552146
+        },
+        {
+          "preprocess_cpu": 7.857399992644787,
+          "host_to_device": 0.9762999834492803,
+          "gpu_forward": 19.196500012185425,
+          "device_to_host": 0.5290000117383897,
+          "nms_cpu": 1.426599978003651,
+          "total": 29.985799978021532
+        },
+        {
+          "preprocess_cpu": 6.311000033747405,
+          "host_to_device": 0.6923999753780663,
+          "gpu_forward": 16.468400019221008,
+          "device_to_host": 0.3787999739870429,
+          "nms_cpu": 1.3277000398375094,
+          "total": 25.17830004217103
+        },
+        {
+          "preprocess_cpu": 6.579300039447844,
+          "host_to_device": 0.7410999969579279,
+          "gpu_forward": 15.192599967122078,
+          "device_to_host": 0.4029999836347997,
+          "nms_cpu": 1.1322000063955784,
+          "total": 24.048199993558228
+        },
+        {
+          "preprocess_cpu": 6.292800011578947,
+          "host_to_device": 0.7239000406116247,
+          "gpu_forward": 15.486599993892014,
+          "device_to_host": 0.3960999893024564,
+          "nms_cpu": 1.355400017928332,
+          "total": 24.254800053313375
+        },
+        {
+          "preprocess_cpu": 11.777499981690198,
+          "host_to_device": 0.950200017541647,
+          "gpu_forward": 15.166700002737343,
+          "device_to_host": 0.3966999938711524,
+          "nms_cpu": 1.2449999921955168,
+          "total": 29.536099988035858
+        },
+        {
+          "preprocess_cpu": 5.9621999971568584,
+          "host_to_device": 0.7978000212460756,
+          "gpu_forward": 14.992200012784451,
+          "device_to_host": 0.42230001417919993,
+          "nms_cpu": 1.275799993891269,
+          "total": 23.450300039257854
+        },
+        {
+          "preprocess_cpu": 5.917300004512072,
+          "host_to_device": 0.7504000095650554,
+          "gpu_forward": 18.780299986246973,
+          "device_to_host": 0.39330002618953586,
+          "nms_cpu": 1.513900002464652,
+          "total": 27.355200028978288
+        },
+        {
+          "preprocess_cpu": 6.700399972032756,
+          "host_to_device": 0.9124000207521021,
+          "gpu_forward": 17.234899976756424,
+          "device_to_host": 0.4461000207811594,
+          "nms_cpu": 1.4525000005960464,
+          "total": 26.746299990918487
+        },
+        {
+          "preprocess_cpu": 8.452099980786443,
+          "host_to_device": 0.9384999866597354,
+          "gpu_forward": 25.309899996500462,
+          "device_to_host": 0.5265000509098172,
+          "nms_cpu": 2.241999958641827,
+          "total": 37.468999973498285
+        },
+        {
+          "preprocess_cpu": 7.033400004729629,
+          "host_to_device": 0.7744999602437019,
+          "gpu_forward": 19.256800005678087,
+          "device_to_host": 2.6035000337287784,
+          "nms_cpu": 3.326400008518249,
+          "total": 32.994600012898445
+        },
+        {
+          "preprocess_cpu": 11.117700021713972,
+          "host_to_device": 1.1123999720439315,
+          "gpu_forward": 33.75350002897903,
+          "device_to_host": 0.4133000038564205,
+          "nms_cpu": 2.528299984987825,
+          "total": 48.92520001158118
+        },
+        {
+          "preprocess_cpu": 9.860599995590746,
+          "host_to_device": 1.3290000497363508,
+          "gpu_forward": 26.36659995187074,
+          "device_to_host": 0.48829999286681414,
+          "nms_cpu": 2.043800021056086,
+          "total": 40.08830001112074
+        },
+        {
+          "preprocess_cpu": 7.947899983264506,
+          "host_to_device": 1.125900016631931,
+          "gpu_forward": 22.0652999705635,
+          "device_to_host": 0.45759999193251133,
+          "nms_cpu": 2.4281000369228423,
+          "total": 34.02479999931529
+        },
+        {
+          "preprocess_cpu": 8.40649998281151,
+          "host_to_device": 1.1030000168830156,
+          "gpu_forward": 37.787700013723224,
+          "device_to_host": 0.41849998524412513,
+          "nms_cpu": 1.876500027719885,
+          "total": 49.59220002638176
+        },
+        {
+          "preprocess_cpu": 7.876600022427738,
+          "host_to_device": 0.9202000219374895,
+          "gpu_forward": 24.993699975311756,
+          "device_to_host": 0.6433000089600682,
+          "nms_cpu": 2.1672999719157815,
+          "total": 36.60110000055283
+        },
+        {
+          "preprocess_cpu": 9.1398999793455,
+          "host_to_device": 0.9266000124625862,
+          "gpu_forward": 26.546599983703345,
+          "device_to_host": 0.5856000352650881,
+          "nms_cpu": 2.897900005336851,
+          "total": 40.09660001611337
+        },
+        {
+          "preprocess_cpu": 9.736299980431795,
+          "host_to_device": 0.9057000279426575,
+          "gpu_forward": 26.38729999307543,
+          "device_to_host": 0.5437000072561204,
+          "nms_cpu": 3.051700012292713,
+          "total": 40.624700020998716
+        },
+        {
+          "preprocess_cpu": 9.50879999436438,
+          "host_to_device": 1.0607999865897,
+          "gpu_forward": 25.00219998182729,
+          "device_to_host": 0.4618000239133835,
+          "nms_cpu": 2.552199992351234,
+          "total": 38.58579997904599
+        },
+        {
+          "preprocess_cpu": 9.316599986050278,
+          "host_to_device": 1.2335999635979533,
+          "gpu_forward": 30.169400037266314,
+          "device_to_host": 0.5782999796792865,
+          "nms_cpu": 3.0604000203311443,
+          "total": 44.358299986924976
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 7.6289215087890625,
+        "raw_mean_absolute_difference": 0.003113551065325737,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997312426567078,
+            "maximum_score_difference": 0.0007498264312744141
+          }
+        ]
+      }
+    },
+    {
+      "batch": 1,
+      "dtype": "torch.float16",
+      "channels_last": false,
+      "median_ms": {
+        "preprocess_cpu": 7.886000006692484,
+        "host_to_device": 0.8905499998945743,
+        "gpu_forward": 26.05894996668212,
+        "device_to_host": 0.48180000158026814,
+        "nms_cpu": 1.913299987791106,
+        "total": 37.81480004545301
+      },
+      "end_to_end_images_per_second": 26.444672424500723,
+      "gpu_forward_images_per_second": 38.374531639937835,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 16.28149999305606,
+          "host_to_device": 1.2877999688498676,
+          "gpu_forward": 46.385500056203455,
+          "device_to_host": 0.6504999473690987,
+          "nms_cpu": 3.1028000521473587,
+          "total": 67.70810001762584
+        },
+        {
+          "preprocess_cpu": 7.972599996719509,
+          "host_to_device": 0.7956000044941902,
+          "gpu_forward": 25.80969996051863,
+          "device_to_host": 0.48049999168142676,
+          "nms_cpu": 1.5546000213362277,
+          "total": 36.61299997474998
+        },
+        {
+          "preprocess_cpu": 6.4215000020340085,
+          "host_to_device": 0.865299953147769,
+          "gpu_forward": 20.929599995724857,
+          "device_to_host": 0.43270003516227007,
+          "nms_cpu": 1.497599994763732,
+          "total": 30.146699980832636
+        },
+        {
+          "preprocess_cpu": 6.373499985784292,
+          "host_to_device": 0.7613999769091606,
+          "gpu_forward": 44.06250000465661,
+          "device_to_host": 0.5918000242672861,
+          "nms_cpu": 1.7805999959819019,
+          "total": 53.569799987599254
+        },
+        {
+          "preprocess_cpu": 7.131099991966039,
+          "host_to_device": 1.0745999752543867,
+          "gpu_forward": 29.08710000338033,
+          "device_to_host": 0.4501999937929213,
+          "nms_cpu": 1.6901000053621829,
+          "total": 39.43309996975586
+        },
+        {
+          "preprocess_cpu": 7.645700010471046,
+          "host_to_device": 1.0457999887876213,
+          "gpu_forward": 38.18350000074133,
+          "device_to_host": 0.5443999543786049,
+          "nms_cpu": 2.4660000344738364,
+          "total": 49.88539998885244
+        },
+        {
+          "preprocess_cpu": 9.62020002771169,
+          "host_to_device": 1.3608000008389354,
+          "gpu_forward": 36.756400018930435,
+          "device_to_host": 0.5912999622523785,
+          "nms_cpu": 2.1265000104904175,
+          "total": 50.455200020223856
+        },
+        {
+          "preprocess_cpu": 9.087399987038225,
+          "host_to_device": 1.0179000091739,
+          "gpu_forward": 29.554500011727214,
+          "device_to_host": 0.6269000004976988,
+          "nms_cpu": 2.2600999800488353,
+          "total": 42.54679998848587
+        },
+        {
+          "preprocess_cpu": 11.388199985958636,
+          "host_to_device": 1.586299971677363,
+          "gpu_forward": 30.41710000252351,
+          "device_to_host": 0.5315000307746232,
+          "nms_cpu": 2.9607999604195356,
+          "total": 46.88389995135367
+        },
+        {
+          "preprocess_cpu": 9.089099999982864,
+          "host_to_device": 1.0377999860793352,
+          "gpu_forward": 29.801899974700063,
+          "device_to_host": 0.4304000176489353,
+          "nms_cpu": 2.0459999796003103,
+          "total": 42.40519995801151
+        },
+        {
+          "preprocess_cpu": 7.799400016665459,
+          "host_to_device": 0.9436000254936516,
+          "gpu_forward": 26.308199972845614,
+          "device_to_host": 0.47560001257807016,
+          "nms_cpu": 2.6326000224798918,
+          "total": 38.159400050062686
+        },
+        {
+          "preprocess_cpu": 8.853599952999502,
+          "host_to_device": 0.9158000466413796,
+          "gpu_forward": 21.529899968300015,
+          "device_to_host": 0.458399998024106,
+          "nms_cpu": 1.5225000097416341,
+          "total": 33.28019997570664
+        },
+        {
+          "preprocess_cpu": 5.843100021593273,
+          "host_to_device": 0.7571000023745,
+          "gpu_forward": 22.384299954865128,
+          "device_to_host": 0.49860001308843493,
+          "nms_cpu": 2.3609999916516244,
+          "total": 31.84409998357296
+        },
+        {
+          "preprocess_cpu": 9.60369996028021,
+          "host_to_device": 0.7359000155702233,
+          "gpu_forward": 22.16360002057627,
+          "device_to_host": 0.3986000083386898,
+          "nms_cpu": 1.3330999645404518,
+          "total": 34.23489996930584
+        },
+        {
+          "preprocess_cpu": 6.411799986381084,
+          "host_to_device": 0.7141000241972506,
+          "gpu_forward": 23.722999962046742,
+          "device_to_host": 0.45140000293031335,
+          "nms_cpu": 1.4532000059261918,
+          "total": 32.75349998148158
+        },
+        {
+          "preprocess_cpu": 7.106400036718696,
+          "host_to_device": 0.7468999829143286,
+          "gpu_forward": 22.59720000438392,
+          "device_to_host": 0.4260999849066138,
+          "nms_cpu": 1.7220000154338777,
+          "total": 32.59860002435744
+        },
+        {
+          "preprocess_cpu": 6.863799993880093,
+          "host_to_device": 0.6942999898456037,
+          "gpu_forward": 20.91750002000481,
+          "device_to_host": 0.4553999751806259,
+          "nms_cpu": 1.7234000260941684,
+          "total": 30.6544000050053
+        },
+        {
+          "preprocess_cpu": 6.88939995598048,
+          "host_to_device": 0.7433000137098134,
+          "gpu_forward": 25.192400033120066,
+          "device_to_host": 0.5753999575972557,
+          "nms_cpu": 2.938700024969876,
+          "total": 36.33919998537749
+        },
+        {
+          "preprocess_cpu": 14.61170002585277,
+          "host_to_device": 1.0026999516412616,
+          "gpu_forward": 35.83310003159568,
+          "device_to_host": 0.5435000057332218,
+          "nms_cpu": 3.2055999618023634,
+          "total": 55.19659997662529
+        },
+        {
+          "preprocess_cpu": 10.803500015754253,
+          "host_to_device": 0.7226000307127833,
+          "gpu_forward": 23.862299975007772,
+          "device_to_host": 0.4831000114791095,
+          "nms_cpu": 1.5987000078894198,
+          "total": 37.47020004084334
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 5.126686096191406,
+        "raw_mean_absolute_difference": 0.004328992683440447,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.0024739503860473633
+          }
+        ]
+      }
+    },
+    {
+      "batch": 1,
+      "dtype": "torch.float16",
+      "channels_last": true,
+      "median_ms": {
+        "preprocess_cpu": 8.58654995681718,
+        "host_to_device": 0.9496500133536756,
+        "gpu_forward": 25.97560003050603,
+        "device_to_host": 0.5393499741330743,
+        "nms_cpu": 1.9192000036127865,
+        "total": 37.19880001153797
+      },
+      "end_to_end_images_per_second": 26.882587602014837,
+      "gpu_forward_images_per_second": 38.49766699616521,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 7.610699976794422,
+          "host_to_device": 0.8235999848693609,
+          "gpu_forward": 18.84750003227964,
+          "device_to_host": 0.4068000125698745,
+          "nms_cpu": 1.6255999798886478,
+          "total": 29.314199986401945
+        },
+        {
+          "preprocess_cpu": 8.892799960449338,
+          "host_to_device": 0.9464999893680215,
+          "gpu_forward": 28.97710003890097,
+          "device_to_host": 0.4044999950565398,
+          "nms_cpu": 1.3297999976202846,
+          "total": 40.550699981395155
+        },
+        {
+          "preprocess_cpu": 7.021099969279021,
+          "host_to_device": 0.8694000425748527,
+          "gpu_forward": 19.863299967255443,
+          "device_to_host": 0.4230000195093453,
+          "nms_cpu": 1.2801999691873789,
+          "total": 29.45699996780604
+        },
+        {
+          "preprocess_cpu": 6.3106000307016075,
+          "host_to_device": 0.9613999864086509,
+          "gpu_forward": 25.695900025311857,
+          "device_to_host": 0.4156999639235437,
+          "nms_cpu": 1.4078000094741583,
+          "total": 34.79140001581982
+        },
+        {
+          "preprocess_cpu": 6.49679999332875,
+          "host_to_device": 0.7912000291980803,
+          "gpu_forward": 23.70419999351725,
+          "device_to_host": 0.4658999969251454,
+          "nms_cpu": 1.310400024522096,
+          "total": 32.76850003749132
+        },
+        {
+          "preprocess_cpu": 6.382999999914318,
+          "host_to_device": 0.7982999668456614,
+          "gpu_forward": 22.32490002643317,
+          "device_to_host": 0.5112999933771789,
+          "nms_cpu": 1.783300016541034,
+          "total": 31.800800003111362
+        },
+        {
+          "preprocess_cpu": 9.01989999692887,
+          "host_to_device": 0.9246999979950488,
+          "gpu_forward": 29.03190004872158,
+          "device_to_host": 0.555399979930371,
+          "nms_cpu": 1.951600017491728,
+          "total": 41.4835000410676
+        },
+        {
+          "preprocess_cpu": 9.18589998036623,
+          "host_to_device": 1.0664999717846513,
+          "gpu_forward": 23.39760004542768,
+          "device_to_host": 0.5262999911792576,
+          "nms_cpu": 1.7074999632313848,
+          "total": 35.883799951989204
+        },
+        {
+          "preprocess_cpu": 6.827799952588975,
+          "host_to_device": 0.8210000232793391,
+          "gpu_forward": 19.396600022446364,
+          "device_to_host": 0.4385999636724591,
+          "nms_cpu": 1.691300014499575,
+          "total": 29.175299976486713
+        },
+        {
+          "preprocess_cpu": 7.950100000016391,
+          "host_to_device": 0.9031000081449747,
+          "gpu_forward": 20.38219996029511,
+          "device_to_host": 0.5419999943114817,
+          "nms_cpu": 2.8659000527113676,
+          "total": 32.643300015479326
+        },
+        {
+          "preprocess_cpu": 9.20969998696819,
+          "host_to_device": 1.1570000206120312,
+          "gpu_forward": 23.0209999717772,
+          "device_to_host": 0.4700000281445682,
+          "nms_cpu": 1.7588000046089292,
+          "total": 35.61650001211092
+        },
+        {
+          "preprocess_cpu": 7.6657000463455915,
+          "host_to_device": 1.2412999640218914,
+          "gpu_forward": 31.47500002523884,
+          "device_to_host": 0.6458999705500901,
+          "nms_cpu": 2.542200032621622,
+          "total": 43.57010003877804
+        },
+        {
+          "preprocess_cpu": 9.340300050098449,
+          "host_to_device": 0.9383999858982861,
+          "gpu_forward": 21.979200013447553,
+          "device_to_host": 0.5366999539546669,
+          "nms_cpu": 3.3257000031881034,
+          "total": 36.12030000658706
+        },
+        {
+          "preprocess_cpu": 11.12669997382909,
+          "host_to_device": 1.7231000238098204,
+          "gpu_forward": 31.39979997649789,
+          "device_to_host": 0.6407999899238348,
+          "nms_cpu": 1.886799989733845,
+          "total": 46.77719995379448
+        },
+        {
+          "preprocess_cpu": 9.701900009531528,
+          "host_to_device": 0.89490000391379,
+          "gpu_forward": 37.11680002743378,
+          "device_to_host": 0.8367999689653516,
+          "nms_cpu": 4.250400001183152,
+          "total": 52.800800011027604
+        },
+        {
+          "preprocess_cpu": 17.92770001338795,
+          "host_to_device": 1.4562999713234603,
+          "gpu_forward": 51.06500000692904,
+          "device_to_host": 0.7814000127837062,
+          "nms_cpu": 3.70850000763312,
+          "total": 74.93890001205727
+        },
+        {
+          "preprocess_cpu": 12.011000013444573,
+          "host_to_device": 1.3842000043950975,
+          "gpu_forward": 33.66149996872991,
+          "device_to_host": 0.8114000083878636,
+          "nms_cpu": 3.521700040437281,
+          "total": 51.38980003539473
+        },
+        {
+          "preprocess_cpu": 9.57120000384748,
+          "host_to_device": 0.9528000373393297,
+          "gpu_forward": 28.468199947383255,
+          "device_to_host": 0.5497999954968691,
+          "nms_cpu": 2.54840002162382,
+          "total": 42.09040000569075
+        },
+        {
+          "preprocess_cpu": 7.548200024757534,
+          "host_to_device": 1.1265999637544155,
+          "gpu_forward": 26.255300035700202,
+          "device_to_host": 0.6003999733366072,
+          "nms_cpu": 2.746800018940121,
+          "total": 38.27730001648888
+        },
+        {
+          "preprocess_cpu": 8.280299953185022,
+          "host_to_device": 2.2386000491678715,
+          "gpu_forward": 29.619899985846132,
+          "device_to_host": 0.6841999711468816,
+          "nms_cpu": 4.006000002846122,
+          "total": 44.82899996219203
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 4.7563629150390625,
+        "raw_mean_absolute_difference": 0.004276346415281296,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.0012664198875427246
+          }
+        ]
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float32",
+      "channels_last": false,
+      "median_ms": {
+        "preprocess_cpu": 29.885349998949096,
+        "host_to_device": 1.8527499923948199,
+        "gpu_forward": 22.14420001837425,
+        "device_to_host": 1.3205999857746065,
+        "nms_cpu": 8.618750027380884,
+        "total": 67.44154999614693
+      },
+      "end_to_end_images_per_second": 59.31061786433627,
+      "gpu_forward_images_per_second": 180.63420654984068,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 31.15819999948144,
+          "host_to_device": 1.7520000110380352,
+          "gpu_forward": 21.328700007870793,
+          "device_to_host": 1.4497999800369143,
+          "nms_cpu": 14.247599989175797,
+          "total": 69.93629998760298
+        },
+        {
+          "preprocess_cpu": 54.017200018279254,
+          "host_to_device": 3.4561000065878034,
+          "gpu_forward": 32.331000023987144,
+          "device_to_host": 0.9789999458007514,
+          "nms_cpu": 8.665000030305237,
+          "total": 99.44830002496019
+        },
+        {
+          "preprocess_cpu": 27.853499981574714,
+          "host_to_device": 2.141700009815395,
+          "gpu_forward": 28.526000038255006,
+          "device_to_host": 1.059599977452308,
+          "nms_cpu": 9.786700014956295,
+          "total": 69.36750002205372
+        },
+        {
+          "preprocess_cpu": 36.92619997309521,
+          "host_to_device": 2.2243999992497265,
+          "gpu_forward": 31.231499975547194,
+          "device_to_host": 2.3738000309094787,
+          "nms_cpu": 17.237699998077005,
+          "total": 89.99359997687861
+        },
+        {
+          "preprocess_cpu": 80.3845000336878,
+          "host_to_device": 2.115999988745898,
+          "gpu_forward": 29.478600015863776,
+          "device_to_host": 1.541399979032576,
+          "nms_cpu": 11.531700030900538,
+          "total": 125.05220004823059
+        },
+        {
+          "preprocess_cpu": 35.11370002524927,
+          "host_to_device": 1.8006999744102359,
+          "gpu_forward": 27.195799979381263,
+          "device_to_host": 1.6998000210151076,
+          "nms_cpu": 14.344800030812621,
+          "total": 80.1548000308685
+        },
+        {
+          "preprocess_cpu": 45.72719999123365,
+          "host_to_device": 2.153199980966747,
+          "gpu_forward": 36.58529999665916,
+          "device_to_host": 1.4535000082105398,
+          "nms_cpu": 13.118600007146597,
+          "total": 99.03779998421669
+        },
+        {
+          "preprocess_cpu": 31.680699961725622,
+          "host_to_device": 2.3462999961338937,
+          "gpu_forward": 21.406700019724667,
+          "device_to_host": 0.9624999947845936,
+          "nms_cpu": 7.102700008545071,
+          "total": 63.49889998091385
+        },
+        {
+          "preprocess_cpu": 27.001100010238588,
+          "host_to_device": 1.7719999887049198,
+          "gpu_forward": 20.9307000041008,
+          "device_to_host": 2.1356000215746462,
+          "nms_cpu": 8.087299996986985,
+          "total": 59.92670002160594
+        },
+        {
+          "preprocess_cpu": 25.686100008897483,
+          "host_to_device": 1.8423000001348555,
+          "gpu_forward": 20.7438999786973,
+          "device_to_host": 0.9673999738879502,
+          "nms_cpu": 6.2973000458441675,
+          "total": 55.53700000746176
+        },
+        {
+          "preprocess_cpu": 27.296100044623017,
+          "host_to_device": 1.7715999856591225,
+          "gpu_forward": 23.226299963425845,
+          "device_to_host": 1.7265000496990979,
+          "nms_cpu": 12.124999950174242,
+          "total": 66.14549999358132
+        },
+        {
+          "preprocess_cpu": 31.976300000678748,
+          "host_to_device": 1.7158999689854681,
+          "gpu_forward": 21.346400026232004,
+          "device_to_host": 1.267799991182983,
+          "nms_cpu": 10.078399966005236,
+          "total": 66.38479995308444
+        },
+        {
+          "preprocess_cpu": 28.515600017271936,
+          "host_to_device": 1.9938999903388321,
+          "gpu_forward": 22.88170001702383,
+          "device_to_host": 1.1024000123143196,
+          "nms_cpu": 7.605199993122369,
+          "total": 62.09880003007129
+        },
+        {
+          "preprocess_cpu": 30.641399964224547,
+          "host_to_device": 2.0913000334985554,
+          "gpu_forward": 27.981899969745427,
+          "device_to_host": 1.4331000274978578,
+          "nms_cpu": 8.272800012491643,
+          "total": 70.42050000745803
+        },
+        {
+          "preprocess_cpu": 29.757699987385422,
+          "host_to_device": 1.8631999846547842,
+          "gpu_forward": 21.2848000228405,
+          "device_to_host": 1.0378999868407845,
+          "nms_cpu": 7.144399976823479,
+          "total": 61.08799995854497
+        },
+        {
+          "preprocess_cpu": 30.01300001051277,
+          "host_to_device": 1.8114999984391034,
+          "gpu_forward": 29.980999999679625,
+          "device_to_host": 1.0352000244893134,
+          "nms_cpu": 6.45679997978732,
+          "total": 69.29750001290813
+        },
+        {
+          "preprocess_cpu": 24.390999984461814,
+          "host_to_device": 1.7954999930225313,
+          "gpu_forward": 20.955500018317252,
+          "device_to_host": 0.8882999536581337,
+          "nms_cpu": 5.122100003063679,
+          "total": 53.15239995252341
+        },
+        {
+          "preprocess_cpu": 21.943699975963682,
+          "host_to_device": 1.6499000485055149,
+          "gpu_forward": 20.583399978931993,
+          "device_to_host": 1.1972999782301486,
+          "nms_cpu": 6.537600012961775,
+          "total": 51.911899994593114
+        },
+        {
+          "preprocess_cpu": 22.852800029795617,
+          "host_to_device": 1.8319999799132347,
+          "gpu_forward": 21.390600013546646,
+          "device_to_host": 1.37339998036623,
+          "nms_cpu": 8.57250002445653,
+          "total": 56.02130002807826
+        },
+        {
+          "preprocess_cpu": 26.858900033403188,
+          "host_to_device": 1.9175999914295971,
+          "gpu_forward": 21.122900012414902,
+          "device_to_host": 2.9494999907910824,
+          "nms_cpu": 15.649400011170655,
+          "total": 68.49830003920943
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 5.230560302734375,
+        "raw_mean_absolute_difference": 0.0018467977643013,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997001886367798,
+            "maximum_score_difference": 0.0006061196327209473
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997001886367798,
+            "maximum_score_difference": 0.0006061196327209473
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997001886367798,
+            "maximum_score_difference": 0.0006061196327209473
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997001886367798,
+            "maximum_score_difference": 0.0006061196327209473
+          }
+        ]
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float32",
+      "channels_last": true,
+      "median_ms": {
+        "preprocess_cpu": 23.538050008937716,
+        "host_to_device": 1.8298499926459044,
+        "gpu_forward": 18.135699996491894,
+        "device_to_host": 0.9734499908518046,
+        "nms_cpu": 6.418050004867837,
+        "total": 51.135199988493696
+      },
+      "end_to_end_images_per_second": 78.22400227045301,
+      "gpu_forward_images_per_second": 220.55944908516054,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 25.866800046060234,
+          "host_to_device": 2.174199966248125,
+          "gpu_forward": 18.519100034609437,
+          "device_to_host": 0.9198999614454806,
+          "nms_cpu": 8.823800017125905,
+          "total": 56.30380002548918
+        },
+        {
+          "preprocess_cpu": 23.771499982103705,
+          "host_to_device": 1.7649999936111271,
+          "gpu_forward": 18.270000000484288,
+          "device_to_host": 0.958200020249933,
+          "nms_cpu": 6.521999952383339,
+          "total": 51.28669994883239
+        },
+        {
+          "preprocess_cpu": 28.028600034303963,
+          "host_to_device": 1.8841999699361622,
+          "gpu_forward": 24.358700029551983,
+          "device_to_host": 0.985999999102205,
+          "nms_cpu": 7.032599998638034,
+          "total": 62.29010003153235
+        },
+        {
+          "preprocess_cpu": 26.068300008773804,
+          "host_to_device": 1.7991999629884958,
+          "gpu_forward": 18.50689999992028,
+          "device_to_host": 1.0959000210277736,
+          "nms_cpu": 6.043999979738146,
+          "total": 53.5142999724485
+        },
+        {
+          "preprocess_cpu": 23.13829999184236,
+          "host_to_device": 1.7680000164546072,
+          "gpu_forward": 17.882599961012602,
+          "device_to_host": 0.9044000180438161,
+          "nms_cpu": 5.025799968279898,
+          "total": 48.71909995563328
+        },
+        {
+          "preprocess_cpu": 27.652300021145493,
+          "host_to_device": 1.832399982959032,
+          "gpu_forward": 17.85780000500381,
+          "device_to_host": 0.8950000046752393,
+          "nms_cpu": 6.521300005260855,
+          "total": 54.75880001904443
+        },
+        {
+          "preprocess_cpu": 24.630500003695488,
+          "host_to_device": 2.4828999885357916,
+          "gpu_forward": 21.79729996714741,
+          "device_to_host": 2.9005000251345336,
+          "nms_cpu": 9.548300004098564,
+          "total": 61.35949998861179
+        },
+        {
+          "preprocess_cpu": 27.32520003337413,
+          "host_to_device": 1.7576999962329865,
+          "gpu_forward": 17.974199960008264,
+          "device_to_host": 0.9552000556141138,
+          "nms_cpu": 9.355999995023012,
+          "total": 57.36830004025251
+        },
+        {
+          "preprocess_cpu": 25.90750000672415,
+          "host_to_device": 2.0169999916106462,
+          "gpu_forward": 18.424700014293194,
+          "device_to_host": 0.9852999937720597,
+          "nms_cpu": 6.542199989780784,
+          "total": 53.87669999618083
+        },
+        {
+          "preprocess_cpu": 23.304600035771728,
+          "host_to_device": 1.8063999596051872,
+          "gpu_forward": 18.40300002368167,
+          "device_to_host": 0.9763999842107296,
+          "nms_cpu": 6.314800004474819,
+          "total": 50.80520000774413
+        },
+        {
+          "preprocess_cpu": 22.869099979288876,
+          "host_to_device": 1.8553999834693968,
+          "gpu_forward": 18.0013999924995,
+          "device_to_host": 0.9704999974928796,
+          "nms_cpu": 5.272000038530678,
+          "total": 48.96839999128133
+        },
+        {
+          "preprocess_cpu": 21.538699977099895,
+          "host_to_device": 1.7875999910756946,
+          "gpu_forward": 18.293000000994653,
+          "device_to_host": 1.2069999938830733,
+          "nms_cpu": 6.296000035945326,
+          "total": 49.12229999899864
+        },
+        {
+          "preprocess_cpu": 22.999499982688576,
+          "host_to_device": 2.18400004087016,
+          "gpu_forward": 29.40559998387471,
+          "device_to_host": 1.1115000233985484,
+          "nms_cpu": 6.662299972958863,
+          "total": 62.362900003790855
+        },
+        {
+          "preprocess_cpu": 21.999899996444583,
+          "host_to_device": 1.8424000008963048,
+          "gpu_forward": 17.97169999917969,
+          "device_to_host": 0.9065000340342522,
+          "nms_cpu": 5.128899996634573,
+          "total": 47.849400027189404
+        },
+        {
+          "preprocess_cpu": 21.508099976927042,
+          "host_to_device": 1.7971000052057207,
+          "gpu_forward": 17.99730001948774,
+          "device_to_host": 1.7188999918289483,
+          "nms_cpu": 6.310999975539744,
+          "total": 49.33239996898919
+        },
+        {
+          "preprocess_cpu": 22.251199989113957,
+          "host_to_device": 1.8139000167138875,
+          "gpu_forward": 17.981200013309717,
+          "device_to_host": 0.9315999923273921,
+          "nms_cpu": 6.523899966850877,
+          "total": 49.50179997831583
+        },
+        {
+          "preprocess_cpu": 22.779999999329448,
+          "host_to_device": 1.9055999582633376,
+          "gpu_forward": 17.994699999690056,
+          "device_to_host": 0.9428000194020569,
+          "nms_cpu": 6.042200024239719,
+          "total": 49.66530000092462
+        },
+        {
+          "preprocess_cpu": 24.862400023266673,
+          "host_to_device": 1.8273000023327768,
+          "gpu_forward": 21.26269997097552,
+          "device_to_host": 0.9868000051937997,
+          "nms_cpu": 6.903400004375726,
+          "total": 55.842600006144494
+        },
+        {
+          "preprocess_cpu": 24.027600011322647,
+          "host_to_device": 1.8458999693393707,
+          "gpu_forward": 17.969800042919815,
+          "device_to_host": 1.114899991080165,
+          "nms_cpu": 6.0255000134930015,
+          "total": 50.983700028155
+        },
+        {
+          "preprocess_cpu": 21.808299992699176,
+          "host_to_device": 1.768200017977506,
+          "gpu_forward": 17.88020000094548,
+          "device_to_host": 0.9258000063709915,
+          "nms_cpu": 5.270499968901277,
+          "total": 47.65299998689443
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 7.02935791015625,
+        "raw_mean_absolute_difference": 0.003020296571776271,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997630715370178,
+            "maximum_score_difference": 0.0006772875785827637
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997630715370178,
+            "maximum_score_difference": 0.0006772875785827637
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997630715370178,
+            "maximum_score_difference": 0.0006772875785827637
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.9997630715370178,
+            "maximum_score_difference": 0.0006772875785827637
+          }
+        ]
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float16",
+      "channels_last": false,
+      "median_ms": {
+        "preprocess_cpu": 20.70979998097755,
+        "host_to_device": 1.8870499916374683,
+        "gpu_forward": 18.906849989434704,
+        "device_to_host": 1.0238000249955803,
+        "nms_cpu": 5.582899961154908,
+        "total": 51.67699998128228
+      },
+      "end_to_end_images_per_second": 77.40387409193305,
+      "gpu_forward_images_per_second": 211.56353396971105,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 21.470399980898947,
+          "host_to_device": 5.611600005067885,
+          "gpu_forward": 17.21620000898838,
+          "device_to_host": 1.1123999720439315,
+          "nms_cpu": 5.824899999424815,
+          "total": 51.23549996642396
+        },
+        {
+          "preprocess_cpu": 22.780900006182492,
+          "host_to_device": 1.9107999978587031,
+          "gpu_forward": 26.743999973405153,
+          "device_to_host": 0.9960000170394778,
+          "nms_cpu": 5.397700006142259,
+          "total": 57.829400000628084
+        },
+        {
+          "preprocess_cpu": 20.872199966106564,
+          "host_to_device": 1.9755000248551369,
+          "gpu_forward": 34.71410000929609,
+          "device_to_host": 1.011700020171702,
+          "nms_cpu": 5.445299961138517,
+          "total": 64.01879998156801
+        },
+        {
+          "preprocess_cpu": 18.871699983719736,
+          "host_to_device": 1.5733000473119318,
+          "gpu_forward": 18.46229995135218,
+          "device_to_host": 1.0220000403933227,
+          "nms_cpu": 5.018399970140308,
+          "total": 44.94769999291748
+        },
+        {
+          "preprocess_cpu": 19.78850003797561,
+          "host_to_device": 1.6254999791271985,
+          "gpu_forward": 15.414099965710193,
+          "device_to_host": 0.9761000401340425,
+          "nms_cpu": 4.634200013242662,
+          "total": 42.438400036189705
+        },
+        {
+          "preprocess_cpu": 20.23399999598041,
+          "host_to_device": 1.8238999764434993,
+          "gpu_forward": 31.101400032639503,
+          "device_to_host": 0.9901999728754163,
+          "nms_cpu": 4.934200027491897,
+          "total": 59.08370000543073
+        },
+        {
+          "preprocess_cpu": 19.609800016041845,
+          "host_to_device": 1.8632999854162335,
+          "gpu_forward": 15.705699974205345,
+          "device_to_host": 0.9722000104375184,
+          "nms_cpu": 4.3947999947704375,
+          "total": 42.54579998087138
+        },
+        {
+          "preprocess_cpu": 19.380500016268343,
+          "host_to_device": 1.753699965775013,
+          "gpu_forward": 16.71230001375079,
+          "device_to_host": 0.9857999975793064,
+          "nms_cpu": 5.743400019127876,
+          "total": 44.57570001250133
+        },
+        {
+          "preprocess_cpu": 20.547399995848536,
+          "host_to_device": 1.816099975258112,
+          "gpu_forward": 16.43519999925047,
+          "device_to_host": 0.9917000425048172,
+          "nms_cpu": 4.904399975202978,
+          "total": 44.694799988064915
+        },
+        {
+          "preprocess_cpu": 19.928500056266785,
+          "host_to_device": 1.7172999796457589,
+          "gpu_forward": 20.01049998216331,
+          "device_to_host": 1.1418000212870538,
+          "nms_cpu": 4.933499963954091,
+          "total": 47.731600003317
+        },
+        {
+          "preprocess_cpu": 20.00449999468401,
+          "host_to_device": 1.8391000339761376,
+          "gpu_forward": 15.409099985845387,
+          "device_to_host": 0.9743000264279544,
+          "nms_cpu": 4.813799983821809,
+          "total": 43.0408000247553
+        },
+        {
+          "preprocess_cpu": 20.304300007410347,
+          "host_to_device": 1.8595000146888196,
+          "gpu_forward": 16.119299980346113,
+          "device_to_host": 0.9821000276133418,
+          "nms_cpu": 4.676199983805418,
+          "total": 43.94140001386404
+        },
+        {
+          "preprocess_cpu": 20.053200016263872,
+          "host_to_device": 1.6816999996080995,
+          "gpu_forward": 35.67900002235547,
+          "device_to_host": 1.3985999976284802,
+          "nms_cpu": 9.297299955505878,
+          "total": 68.1097999913618
+        },
+        {
+          "preprocess_cpu": 36.88869997859001,
+          "host_to_device": 2.913600008469075,
+          "gpu_forward": 33.07669999776408,
+          "device_to_host": 1.0441000340506434,
+          "nms_cpu": 7.303499965928495,
+          "total": 81.2265999848023
+        },
+        {
+          "preprocess_cpu": 25.289100012741983,
+          "host_to_device": 2.4962000316008925,
+          "gpu_forward": 21.922399988397956,
+          "device_to_host": 1.049300015438348,
+          "nms_cpu": 5.720499961171299,
+          "total": 56.47750000935048
+        },
+        {
+          "preprocess_cpu": 23.435099981725216,
+          "host_to_device": 2.1638000034727156,
+          "gpu_forward": 22.053199994843453,
+          "device_to_host": 1.025600009597838,
+          "nms_cpu": 6.2671999912709,
+          "total": 54.94489998091012
+        },
+        {
+          "preprocess_cpu": 24.420699977781624,
+          "host_to_device": 2.120500023011118,
+          "gpu_forward": 26.358699949923903,
+          "device_to_host": 1.4084000140428543,
+          "nms_cpu": 7.327700033783913,
+          "total": 61.63599999854341
+        },
+        {
+          "preprocess_cpu": 25.02110000932589,
+          "host_to_device": 2.147599996533245,
+          "gpu_forward": 18.73479998903349,
+          "device_to_host": 1.026500016450882,
+          "nms_cpu": 5.786599998828024,
+          "total": 52.71660001017153
+        },
+        {
+          "preprocess_cpu": 22.822300030384213,
+          "host_to_device": 1.9984999671578407,
+          "gpu_forward": 18.24450003914535,
+          "device_to_host": 1.04010000359267,
+          "nms_cpu": 5.743299960158765,
+          "total": 49.84870000043884
+        },
+        {
+          "preprocess_cpu": 23.46400002716109,
+          "host_to_device": 2.153299981728196,
+          "gpu_forward": 19.078899989835918,
+          "device_to_host": 1.0654000216163695,
+          "nms_cpu": 6.356899975799024,
+          "total": 52.1184999961406
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 5.1313629150390625,
+        "raw_mean_absolute_difference": 0.004477599170058966,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.0015741586685180664
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.0015741586685180664
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.0015741586685180664
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.0015741586685180664
+          }
+        ]
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float16",
+      "channels_last": true,
+      "median_ms": {
+        "preprocess_cpu": 23.134849994676188,
+        "host_to_device": 2.0092499908059835,
+        "gpu_forward": 18.685000017285347,
+        "device_to_host": 1.0980999795719981,
+        "nms_cpu": 6.078300008084625,
+        "total": 53.26830002013594
+      },
+      "end_to_end_images_per_second": 75.09156474841436,
+      "gpu_forward_images_per_second": 214.07546140217454,
+      "samples_ms": [
+        {
+          "preprocess_cpu": 26.518200000282377,
+          "host_to_device": 3.056799992918968,
+          "gpu_forward": 31.099400017410517,
+          "device_to_host": 1.2500000302679837,
+          "nms_cpu": 13.191599980928004,
+          "total": 75.11600002180785
+        },
+        {
+          "preprocess_cpu": 27.718199999071658,
+          "host_to_device": 2.25650001084432,
+          "gpu_forward": 22.66850002342835,
+          "device_to_host": 1.0996999917551875,
+          "nms_cpu": 7.4899999890476465,
+          "total": 61.23290001414716
+        },
+        {
+          "preprocess_cpu": 25.266200012993068,
+          "host_to_device": 2.033800003118813,
+          "gpu_forward": 19.30510002421215,
+          "device_to_host": 1.0781000019051135,
+          "nms_cpu": 6.837199965957552,
+          "total": 54.5204000081867
+        },
+        {
+          "preprocess_cpu": 27.822099975310266,
+          "host_to_device": 2.3524999851360917,
+          "gpu_forward": 23.63310003420338,
+          "device_to_host": 1.1384999961592257,
+          "nms_cpu": 6.47899997420609,
+          "total": 61.425199965015054
+        },
+        {
+          "preprocess_cpu": 23.488299979362637,
+          "host_to_device": 1.8947000498883426,
+          "gpu_forward": 16.443799948319793,
+          "device_to_host": 1.0281000286340714,
+          "nms_cpu": 5.5339999962598085,
+          "total": 48.38890000246465
+        },
+        {
+          "preprocess_cpu": 22.864600003231317,
+          "host_to_device": 2.000299980863929,
+          "gpu_forward": 22.128600045107305,
+          "device_to_host": 1.1662999750114977,
+          "nms_cpu": 6.204799981787801,
+          "total": 54.36459998600185
+        },
+        {
+          "preprocess_cpu": 22.67289999872446,
+          "host_to_device": 1.896000001579523,
+          "gpu_forward": 15.665300015825778,
+          "device_to_host": 1.2632000143639743,
+          "nms_cpu": 5.349299986846745,
+          "total": 46.84670001734048
+        },
+        {
+          "preprocess_cpu": 22.438299958594143,
+          "host_to_device": 2.0182000007480383,
+          "gpu_forward": 25.564700015820563,
+          "device_to_host": 1.2371999910101295,
+          "nms_cpu": 5.927500023972243,
+          "total": 57.18589999014512
+        },
+        {
+          "preprocess_cpu": 23.119599965866655,
+          "host_to_device": 1.866400009021163,
+          "gpu_forward": 15.67829999839887,
+          "device_to_host": 1.2466000043787062,
+          "nms_cpu": 5.833800008986145,
+          "total": 47.74469998665154
+        },
+        {
+          "preprocess_cpu": 22.539999976288527,
+          "host_to_device": 2.0405000541359186,
+          "gpu_forward": 17.913699964992702,
+          "device_to_host": 1.089500030502677,
+          "nms_cpu": 6.241699971724302,
+          "total": 49.825399997644126
+        },
+        {
+          "preprocess_cpu": 26.072499982547015,
+          "host_to_device": 1.9518000190146267,
+          "gpu_forward": 18.064900010358542,
+          "device_to_host": 1.122899993788451,
+          "nms_cpu": 6.156800023745745,
+          "total": 53.36890002945438
+        },
+        {
+          "preprocess_cpu": 23.15010002348572,
+          "host_to_device": 1.9360000151209533,
+          "gpu_forward": 15.6678999774158,
+          "device_to_host": 1.0947000118903816,
+          "nms_cpu": 5.73229999281466,
+          "total": 47.581000020727515
+        },
+        {
+          "preprocess_cpu": 24.50130000943318,
+          "host_to_device": 2.2359000286087394,
+          "gpu_forward": 17.873800010420382,
+          "device_to_host": 1.027399965096265,
+          "nms_cpu": 5.723799986299127,
+          "total": 51.362199999857694
+        },
+        {
+          "preprocess_cpu": 22.553900023922324,
+          "host_to_device": 1.9792999955825508,
+          "gpu_forward": 16.159299993887544,
+          "device_to_host": 1.0503000230528414,
+          "nms_cpu": 5.392499966546893,
+          "total": 47.13530000299215
+        },
+        {
+          "preprocess_cpu": 20.747900009155273,
+          "host_to_device": 1.8675999599508941,
+          "gpu_forward": 15.223100024741143,
+          "device_to_host": 1.039800001308322,
+          "nms_cpu": 5.605900019872934,
+          "total": 44.484300015028566
+        },
+        {
+          "preprocess_cpu": 22.263200022280216,
+          "host_to_device": 1.9400999881327152,
+          "gpu_forward": 15.741500013973564,
+          "device_to_host": 1.0578000219538808,
+          "nms_cpu": 6.197599985171109,
+          "total": 47.200200031511486
+        },
+        {
+          "preprocess_cpu": 22.963099996559322,
+          "host_to_device": 2.1245000534690917,
+          "gpu_forward": 28.289299982134253,
+          "device_to_host": 1.0210999753326178,
+          "nms_cpu": 5.488099996000528,
+          "total": 59.88610000349581
+        },
+        {
+          "preprocess_cpu": 20.969800010789186,
+          "host_to_device": 1.8558999872766435,
+          "gpu_forward": 21.574400016106665,
+          "device_to_host": 1.0964999673888087,
+          "nms_cpu": 7.671100029256195,
+          "total": 53.1677000108175
+        },
+        {
+          "preprocess_cpu": 24.646899953950197,
+          "host_to_device": 2.1396000520326197,
+          "gpu_forward": 22.366699995473027,
+          "device_to_host": 1.2581999762915075,
+          "nms_cpu": 5.999799992423505,
+          "total": 56.411199970170856
+        },
+        {
+          "preprocess_cpu": 27.513800014276057,
+          "host_to_device": 2.5366999907419086,
+          "gpu_forward": 25.05539997946471,
+          "device_to_host": 1.2608999968506396,
+          "nms_cpu": 8.781899989116937,
+          "total": 65.14869997045025
+        }
+      ],
+      "accuracy_vs_fp32_batch1": {
+        "raw_max_absolute_difference": 4.7563629150390625,
+        "raw_mean_absolute_difference": 0.004390372429043055,
+        "raw_allclose_atol_2_rtol_0_05": true,
+        "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+        "detections_match": true,
+        "per_image": [
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.002024054527282715
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.002024054527282715
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.002024054527282715
+          },
+          {
+            "matching": true,
+            "detections": 3,
+            "minimum_same_class_iou": 0.997725248336792,
+            "maximum_score_difference": 0.002024054527282715
+          }
+        ]
+      }
+    }
+  ],
+  "onnx": {
+    "onnx_path": "data\\yolox\\yolox_tiny_416.onnx",
+    "onnx_sha256": "9cd20b36da2af4102bc6160decda93ffb32d7c9bcbf58bb675e980fa92398ddc",
+    "onnx_version": "1.17.0",
+    "onnxruntime_version": "1.20.2",
+    "session_providers": [
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "profile_node_events_by_provider": {
+      "CUDAExecutionProvider": 5325
+    },
+    "profile_path": "data\\yolox\\ort_profile_2026-12-02_03-17-45.json",
+    "timing_scope": "batch1 preprocessed CPU input to CPU output; includes H2D, forward, D2H; excludes preprocessing/NMS",
+    "ort_median_ms": 9.228350012563169,
+    "ort_samples_ms": [
+      27.367900009267032,
+      27.024699957109988,
+      27.223500015679747,
+      27.055200014729053,
+      26.80799999507144,
+      9.281000006012619,
+      16.640399990137666,
+      19.039400038309395,
+      17.519400047603995,
+      8.823600015603006,
+      8.472200017422438,
+      8.456300012767315,
+      8.776500006206334,
+      11.586399981752038,
+      8.475999988149852,
+      8.453099988400936,
+      9.066099999472499,
+      9.17570001911372,
+      8.318399952258915,
+      8.27029999345541
+    ],
+    "pytorch_same_scope_median_ms": 19.160450028721243,
+    "pytorch_same_scope_samples_ms": [
+      20.304700010456145,
+      25.570500001776963,
+      19.616800011135638,
+      13.07380001526326,
+      13.768499949947,
+      19.36450001085177,
+      14.035000000149012,
+      23.987799999304116,
+      26.948899962008,
+      15.408099978230894,
+      13.381700031459332,
+      19.046900037210435,
+      27.19490003073588,
+      21.030599949881434,
+      14.626600022893399,
+      19.30960000026971,
+      18.53350002784282,
+      15.09910001186654,
+      14.901699963957071,
+      19.27400002023205
+    ],
+    "max_absolute_difference": 1.920318603515625,
+    "mean_absolute_difference": 0.001990850083529949,
+    "allclose_atol_0_001_rtol_0_001": false,
+    "accuracy_vs_pytorch": {
+      "raw_max_absolute_difference": 1.920318603515625,
+      "raw_mean_absolute_difference": 0.001990850083529949,
+      "raw_allclose_atol_2_rtol_0_05": true,
+      "detection_tolerance": "same count/classes, unique matches, IoU >= 0.90, score difference <= 0.05",
+      "detections_match": true,
+      "per_image": [
+        {
+          "matching": true,
+          "detections": 3,
+          "minimum_same_class_iou": 0.9998033046722412,
+          "maximum_score_difference": 0.0017207860946655273
+        }
+      ]
+    }
+  }
+}

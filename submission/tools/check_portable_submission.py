@@ -33,6 +33,11 @@ def main():
     current = hashlib.sha256((ROOT / "lab/s1/pipeline.py").read_bytes()).hexdigest()[:16]
     if current != selected["config"]["pipeline_sha"]:
         problems.append("Current pipeline does not match the selected benchmark's source hash.")
+    matrix = json.loads((ROOT / "results/s2/matrix.json").read_text())
+    predictions = ROOT / "submission/s2/predictions.yaml"
+    actual_predictions = hashlib.sha256(predictions.read_bytes()).hexdigest()[:16]
+    if actual_predictions != matrix["predictions_sha"]:
+        problems.append("Current predictions differ from the exact pre-matrix bytes. Preserve/restore the original committed record; never rewrite predictions after measuring.")
     print("FROZEN and selected-pipeline checks completed.")
     if problems:
         for issue in problems:
