@@ -58,7 +58,35 @@ def policy_queue(obs: Obs, mem: dict) -> int:
       * a burst that lasts less than one cold start
       * scaling down too eagerly, then paying the cold start again
     """
-    raise NotImplementedError("TODO: section 2, stage 6")
+    capacity = max(obs.capacity, 1e-6)
+    previous = mem.get("previous")
+    if previous is None:
+        rate = float(obs.running)
+        trend = 0.0
+    else:
+        last_t, last_waiting, last_rate = previous
+        elapsed = max(1.0, obs.t - last_t)
+        # Queue conservation: arrivals = completed work + change in backlog.
+        served_rate = obs.ready * capacity if obs.waiting else obs.running
+        rate = max(0.0, served_rate + (obs.waiting - last_waiting) / elapsed)
+        trend = max(0.0, (rate - last_rate) / elapsed)
+    mem["previous"] = (obs.t, obs.waiting, rate)
+
+    # Provision for arrivals during startup and drain existing backlog afterwards.
+    horizon = max(DECIDE_EVERY, obs.cold_s)
+    forecast = rate + trend * min(horizon, 10.0)
+    demand = forecast + obs.waiting / max(10.0, horizon)
+    desired = max(MIN_WORKERS, min(MAX_WORKERS, math.ceil(demand / (0.9 * capacity))))
+
+    # Recommendations include both Ready and starting workers; never add starting twice.
+    current = obs.ready + obs.starting
+    history = mem.setdefault("recommendations", [])
+    history.append((obs.t, desired))
+    window = max(15.0, obs.cold_s)
+    history[:] = [(t, n) for t, n in history if obs.t - t <= window]
+    if desired < current:
+        desired = max(n for _, n in history)
+    return desired
 
 
 POLICIES = {"cpu": policy_cpu, "queue": policy_queue}
