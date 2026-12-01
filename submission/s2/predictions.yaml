@@ -1,0 +1,18 @@
+# AI-assisted estimates requested by the student, recorded before matrix.
+# Keep unchanged after measuring; disclose AI assistance in the personal report.
+n_workers: 8
+w1_route_cost:
+  threads: 0.9
+  processes: 3.0
+  async: 1.0
+  why: "Python arithmetic holds the GIL: threads add overhead, processes can use cores but pay spawn/IPC costs, and CPU coroutines do not yield."
+w2_checksum:
+  threads: 3.0
+  processes: 2.0
+  async: 1.0
+  why: "SHA256 releases the GIL for large buffers, allowing threads to run in parallel; processes also parallelize but pay startup costs, while the async harness runs CPU calls in the event loop."
+w3_remote_call:
+  threads: 6.0
+  processes: 4.0
+  async: 7.0
+  why: "IO waits can overlap in all three modes; socket/server overhead prevents ideal 8x scaling and spawn costs make processes less attractive for short requests."
