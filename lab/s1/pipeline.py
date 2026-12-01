@@ -46,7 +46,7 @@ class ParcelImages(torch.utils.data.Dataset):
 
 
 def build_model() -> torch.nn.Module:
-    return torchvision.models.resnet18(num_classes=10)
+    return torchvision.models.resnet18(num_classes=10).to(memory_format=torch.channels_last)
 
 
 def make_optimizer(model):
@@ -69,7 +69,7 @@ def train_one_epoch(model, opt, loader, device) -> list[float]:
     use_amp = device.type == "cuda"
     scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
     for step, (x, y) in enumerate(loader):
-        x, y = x.to(device), y.to(device)
+        x, y = x.to(device, memory_format=torch.channels_last), y.to(device)
         with torch.autocast(device_type=device.type, dtype=torch.float16, enabled=use_amp):
             loss = F.cross_entropy(model(x), y)
         opt.zero_grad()
@@ -88,5 +88,6 @@ def prepare_for_inference(model, device):
 
 @torch.no_grad()
 def infer_step(model, x):
+    x = x.contiguous(memory_format=torch.channels_last)
     with torch.autocast(device_type=x.device.type, dtype=torch.float16, enabled=x.device.type == "cuda"):
         return model(x)
