@@ -19,7 +19,6 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 import torchvision
-import torchvision.transforms as T
 from PIL import Image
 
 from lab.common import DATA
@@ -35,14 +34,17 @@ class ParcelImages(torch.utils.data.Dataset):
     def __init__(self, split: str):
         d = np.load(DATA / "cifar10k.npz")
         self.x, self.y = d[f"x_{split}"], d[f"y_{split}"]
-        self.tf = T.Compose([T.ToTensor(), T.Normalize(MEAN, STD)])
+        self.mean = np.asarray(MEAN, dtype=np.float32)
+        self.std = np.asarray(STD, dtype=np.float32)
 
     def __len__(self):
         return len(self.y)
 
     def __getitem__(self, i):
         img = Image.fromarray(self.x[i]).resize((IMAGE_SIZE, IMAGE_SIZE), Image.BILINEAR)
-        return self.tf(img), int(self.y[i])
+        pixels = np.asarray(img, dtype=np.float32) / np.float32(255.0)
+        pixels = (pixels - self.mean) / self.std
+        return torch.from_numpy(pixels.transpose(2, 0, 1).copy()), int(self.y[i])
 
 
 def build_model() -> torch.nn.Module:
