@@ -1,0 +1,31 @@
+{
+  "ai_assisted": true,
+  "sources": [
+    {
+      "title": "PyTorch previous versions",
+      "url": "https://pytorch.org/get-started/previous-versions/",
+      "purpose": "Official installation commands and matching torch 2.7.1 / torchvision 0.22.1 wheels for CUDA 12.6."
+    },
+    {
+      "title": "Keras CIFAR-10 dataset source",
+      "url": "https://raw.githubusercontent.com/keras-team/keras/master/keras/src/datasets/cifar10.py",
+      "purpose": "Official mirror URL and pinned SHA256 for the original CIFAR-10 Python archive. The mirror avoids the observed expired-certificate error at the upstream Toronto redirect."
+    },
+    {
+      "title": "Keras CIFAR-10 archive mirror",
+      "url": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/cifar-10-python.tar.gz",
+      "sha256": "6d958be074577803d12ecdefd02955f39262c83c16fe9348329d7fe0b5c001ce",
+      "purpose": "Dataset download used by prepare_data_mirror.py; verify the complete archive before invoking the unchanged lab data preparer."
+    },
+    {
+      "title": "Kubernetes Horizontal Pod Autoscaling",
+      "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+      "purpose": "Reference for autoscaling/v2, external metrics, AverageValue targets and scaling stabilization in the draft serving manifests."
+    },
+    {
+      "title": "Kubernetes liveness, readiness and startup probes",
+      "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+      "purpose": "Reference for separating process health from model readiness and allowing a model to load before readiness or liveness checks take effect."
+    }
+  ]
+}

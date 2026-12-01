@@ -1,0 +1,201 @@
+{
+  "time": 1796155860.9807653,
+  "python": "3.12.6",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cpu",
+  "backend": "gloo",
+  "transport": "localhost IPv4",
+  "torch_threads_per_process": 1,
+  "script_sha256": "ada782e385d19eae6e7e3a68b60e073675b297c0e1008cbb99c263801e7c62c8",
+  "ai_assisted": true,
+  "ring_model": "2*(N-1)/N*S/B; bandwidth-only, not a claim about the Gloo algorithm",
+  "limitations": "Localhost shares CPU and memory; ping-pong bandwidth does not model all collective contention.",
+  "runs": [
+    {
+      "world_size": 2,
+      "size_bytes": 1048,
+      "dtype": "float32",
+      "warmup": 3,
+      "repeats": 7,
+      "max_rank_seconds": [
+        0.0003695000195875764,
+        0.00037369999336078763,
+        0.0004208000027574599,
+        0.0003372000064700842,
+        0.0003958999877795577,
+        0.00039519998244941235,
+        0.0004013000288978219
+      ],
+      "median_seconds": 0.00039519998244941235,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 10279549.756896352,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.00020410004071891308,
+        0.0001970999874174595,
+        0.00020640000002458692,
+        0.0002038999809883535,
+        0.00020489998860284686,
+        0.00016689999029040337,
+        0.00019069999689236283
+      ],
+      "ring_bandwidth_model_seconds": 0.00010194999049417675,
+      "measured_to_ring_model_ratio": 3.8764101941920797
+    },
+    {
+      "world_size": 2,
+      "size_bytes": 1048576,
+      "dtype": "float32",
+      "warmup": 3,
+      "repeats": 7,
+      "max_rank_seconds": [
+        0.015426700003445148,
+        0.014573899970855564,
+        0.014451999973971397,
+        0.0012033999664708972,
+        0.018137100036256015,
+        0.015182800008915365,
+        0.0012735999771393836
+      ],
+      "median_seconds": 0.014573899970855564,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 3147459057.7700734,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.0006819999543949962,
+        0.0006613999721594155,
+        0.0006562000489793718,
+        0.0006814999505877495,
+        0.000666300009470433,
+        0.0007046000100672245,
+        0.0006321999826468527
+      ],
+      "ring_bandwidth_model_seconds": 0.0003331500047352165,
+      "measured_to_ring_model_ratio": 43.745759458832126
+    },
+    {
+      "world_size": 2,
+      "size_bytes": 16777216,
+      "dtype": "float32",
+      "warmup": 3,
+      "repeats": 7,
+      "max_rank_seconds": [
+        0.032517299987375736,
+        0.10109569999622181,
+        0.10031730000628158,
+        0.04250310000497848,
+        0.08305139996809885,
+        0.11915789998602122,
+        0.03889959998195991
+      ],
+      "median_seconds": 0.08305139996809885,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 2844439619.5224953,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.010901200002990663,
+        0.011727400007657707,
+        0.026005799998529255,
+        0.012149700021836907,
+        0.010582100017927587,
+        0.01179650000995025,
+        0.016981000022497028
+      ],
+      "ring_bandwidth_model_seconds": 0.005898250004975125,
+      "measured_to_ring_model_ratio": 14.080684931640008
+    },
+    {
+      "world_size": 4,
+      "size_bytes": 1048,
+      "dtype": "float32",
+      "warmup": 3,
+      "repeats": 7,
+      "max_rank_seconds": [
+        0.0011279999744147062,
+        0.0013589999871328473,
+        0.001215500000398606,
+        0.0012289999867789447,
+        0.0013838000013493001,
+        0.0013461000053212047,
+        0.001287899969611317
+      ],
+      "median_seconds": 0.001287899969611317,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 8953439.53841246,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.00019570003496482968,
+        0.00023880001390352845,
+        0.00020189996575936675,
+        0.0002340999781154096,
+        0.00024850002955645323,
+        0.00024039996787905693,
+        0.0002196999848820269
+      ],
+      "ring_bandwidth_model_seconds": 0.0001755749835865572,
+      "measured_to_ring_model_ratio": 7.335327296080261
+    },
+    {
+      "world_size": 4,
+      "size_bytes": 1048576,
+      "dtype": "float32",
+      "warmup": 3,
+      "repeats": 7,
+      "max_rank_seconds": [
+        0.0024889999767765403,
+        0.0017073999624699354,
+        0.002398400043603033,
+        0.002229599980637431,
+        0.0020558999967761338,
+        0.0017405999824404716,
+        0.0020714999991469085
+      ],
+      "median_seconds": 0.0020714999991469085,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 2648588109.034903,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.0007871999987401068,
+        0.000831599987577647,
+        0.0007610000320710242,
+        0.0007278999546542764,
+        0.0007917999755591154,
+        0.0008924000430852175,
+        0.0008146999753080308
+      ],
+      "ring_bandwidth_model_seconds": 0.0005938499816693366,
+      "measured_to_ring_model_ratio": 3.4882547159870874
+    },
+    {
+      "world_size": 4,
+      "size_bytes": 16777216,
+      "dtype": "float32",
+      "warmup": 3,
+      "repeats": 7,
+      "max_rank_seconds": [
+        0.05040850001387298,
+        0.039627599995583296,
+        0.11547850002534688,
+        0.06369009998161346,
+        0.03073409997159615,
+        0.08402370003750548,
+        0.03500040003564209
+      ],
+      "median_seconds": 0.05040850001387298,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 1783813929.764015,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.013058100012131035,
+        0.013744600000791252,
+        0.029095999954733998,
+        0.012425499968230724,
+        0.024633500026538968,
+        0.03063390002353117,
+        0.01881050004158169
+      ],
+      "ring_bandwidth_model_seconds": 0.014107875031186268,
+      "measured_to_ring_model_ratio": 3.573075314492232
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "time": 1796155549.31467,
+  "python": "3.12.6",
+  "os": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cpu",
+  "backend": "gloo",
+  "transport": "localhost IPv4",
+  "torch_threads_per_process": 1,
+  "script_sha256": "ada782e385d19eae6e7e3a68b60e073675b297c0e1008cbb99c263801e7c62c8",
+  "ai_assisted": true,
+  "ring_model": "2*(N-1)/N*S/B; bandwidth-only, not a claim about the Gloo algorithm",
+  "limitations": "Localhost shares CPU and memory; ping-pong bandwidth does not model all collective contention.",
+  "runs": [
+    {
+      "world_size": 2,
+      "size_bytes": 1048,
+      "dtype": "float32",
+      "warmup": 1,
+      "repeats": 2,
+      "max_rank_seconds": [
+        0.0005842000246047974,
+        0.0007672000210732222
+      ],
+      "median_seconds": 0.0006757000228390098,
+      "sum_correct": true,
+      "link_bandwidth_bytes_per_second": 8042977.5808181865,
+      "link_bandwidth_source": "separate two-rank ping-pong",
+      "ping_pong_round_trip_seconds": [
+        0.00028149998979642987,
+        0.00023970002075657248
+      ],
+      "ring_bandwidth_model_seconds": 0.0001303000026382506,
+      "measured_to_ring_model_ratio": 5.1857253197065765
+    }
+  ]
+}

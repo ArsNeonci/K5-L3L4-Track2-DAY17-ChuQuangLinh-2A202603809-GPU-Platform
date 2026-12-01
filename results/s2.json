@@ -1,0 +1,118 @@
+{
+  "time": 1796155836.5215235,
+  "matrix": {
+    "n": 8,
+    "seconds": {
+      "w1/sequential": 2.548212699999567,
+      "w1/threads": 2.463506200001575,
+      "w1/processes": 1.1521806999808177,
+      "w1/async": 2.692625700030476,
+      "w2/sequential": 1.3673640000051819,
+      "w2/threads": 0.21555339999031276,
+      "w2/processes": 0.809230100014247,
+      "w2/async": 1.389140400046017,
+      "w3/sequential": 6.865988899953663,
+      "w3/threads": 0.7983222999610007,
+      "w3/processes": 1.2154410000075586,
+      "w3/async": 0.7821885999874212
+    },
+    "time": 1796155175.7997527,
+    "fingerprint": {
+      "python": "3.12.6",
+      "os": "Windows 11",
+      "machine": "AMD64",
+      "cpu_count": 16,
+      "node_hash": "5acac9f10b68",
+      "time": 1796155175.8402963,
+      "nvidia_smi": {
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "driver": "566.07",
+        "memory": "4096 MiB",
+        "uuid_hash": "f480cd0d8ecf"
+      },
+      "torch": "2.11.0+cpu",
+      "torch_cuda": null,
+      "torch_hip": null,
+      "cuda_available": false,
+      "mps_available": false
+    },
+    "predictions_sha": "7d337a067f9bdb06",
+    "predictions_mtime": 1796155103.9845915
+  },
+  "scale_w1_processes": {
+    "w": "w1",
+    "mode": "processes",
+    "seconds": {
+      "1": 2.875425499980338,
+      "2": 2.121155699947849,
+      "4": 1.372988199989777,
+      "8": 1.2061880000401288
+    },
+    "time": 1796155188.2260275,
+    "fingerprint": {
+      "python": "3.12.6",
+      "os": "Windows 11",
+      "machine": "AMD64",
+      "cpu_count": 16,
+      "node_hash": "5acac9f10b68",
+      "time": 1796155188.2640612,
+      "nvidia_smi": {
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "driver": "566.07",
+        "memory": "4096 MiB",
+        "uuid_hash": "f480cd0d8ecf"
+      },
+      "torch": "2.11.0+cpu",
+      "torch_cuda": null,
+      "torch_hip": null,
+      "cuda_available": false,
+      "mps_available": false
+    }
+  },
+  "shard": {
+    "n": 4,
+    "total": 6000,
+    "processed_once": 6000,
+    "duplicates": 0,
+    "missing": 0,
+    "per_worker": {
+      "0": 1525,
+      "1": 1447,
+      "2": 1481,
+      "3": 1547
+    },
+    "per_worker_s": {
+      "0": 0.8886817999882624,
+      "1": 0.8526112000108697,
+      "2": 0.8907463999930769,
+      "3": 0.8858668999746442
+    },
+    "wall_s": 1.8755264999927022,
+    "imbalance": 1.0313333333333334,
+    "time": 1796155152.0035484
+  },
+  "autoscale_cpu_sim": {
+    "seed": 1487,
+    "cold_s": 0.1833236999809742,
+    "p95_wait_s": 221,
+    "slo_violation_rate": 0.9650205761316872,
+    "worker_seconds": 306.0,
+    "late_task_seconds": 266522.0,
+    "cost": 53610.4,
+    "scale_changes": 0,
+    "served": 2430,
+    "time": 1796155835.9890993
+  },
+  "autoscale_queue_sim": {
+    "seed": 1487,
+    "cold_s": 0.1833236999809742,
+    "p95_wait_s": 0,
+    "slo_violation_rate": 0.0,
+    "worker_seconds": 575.0,
+    "late_task_seconds": 0.0,
+    "cost": 575.0,
+    "scale_changes": 8,
+    "served": 2430,
+    "time": 1796155836.2770302
+  }
+}
