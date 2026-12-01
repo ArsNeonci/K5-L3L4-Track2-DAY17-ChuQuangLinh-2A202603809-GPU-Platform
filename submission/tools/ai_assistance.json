@@ -9,6 +9,7 @@
     "Generate AI-assisted S2 predictions at the student's explicit request, commit them before matrix, and preserve them unchanged",
     "Offer S3 assumption options and transcribe the student's selected values into numeric YAML with calculated sizing",
     "Prepare draft Kubernetes manifests, reproducibility utilities and bonus experiments",
+    "At the student's explicit follow-up request, prepare four AI-marked reference document drafts with worked examples and student-fill placeholders",
     "Run independent correctness and source-integrity checks"
   ],
   "measurement_policy": "Timing and result JSON files are produced by executed scripts on this computer; values are not manually fabricated or altered.",
@@ -28,6 +29,7 @@
     "submission/s3/DESIGN.* answering all eight questions",
     "report/individual/2A202603809_ChuQuangLinh.md"
   ],
+  "reference_document_status": "The four documents now have AI-assisted teaching drafts. HTML comments identify AI sections and visible banners identify draft status. Their existence does not establish student authorship or verification; the student must review, supply personal information and independently explain the final submission.",
   "limitations_to_disclose": [
     "Public GPU thresholds are provisional and not calibrated for official grading",
     "Windows case-insensitive glob can treat design.yaml as a DESIGN artifact; check portable filenames separately",

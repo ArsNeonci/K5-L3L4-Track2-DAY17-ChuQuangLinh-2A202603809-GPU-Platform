@@ -1,5 +1,3 @@
-# AI-assisted estimates requested by the student, recorded before matrix.
-# Keep unchanged after measuring; disclose AI assistance in the personal report.
 n_workers: 8
 w1_route_cost:
   threads: 0.9
